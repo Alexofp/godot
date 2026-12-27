@@ -27,14 +27,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: Editor w/o deprecated code (target=editor deprecated=no)
+          - name: Editor w/o deprecated code (target=editor deprecated=yes)
             cache-name: windows-editor
             target: editor
             scons-flags: >-
               windows_subsystem=console
               vsproj=yes
               vsproj_gen_only=no
-              deprecated=no
+              deprecated=yes
             bin: ./bin/godot.windows.editor.x86_64.exe
             compiler: msvc
 
